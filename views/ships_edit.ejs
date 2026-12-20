@@ -1,0 +1,39 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+  <style>
+  .explanation{
+    width: 100%;
+    height: 24em;
+  }
+  table { border-collapse: collapse; width: 80%;}
+    th, td { border: 1px solid #6b7280; padding: 6px 12px; }
+    tbody tr:nth-child(even) { background: #f3f4f6; }
+  
+  </style>
+</head>
+<body>
+  <h2><%= data.name %>の編集</h2>
+  <form action="/ships/<%= number %>/update" method="POST">
+    <table>
+      <colgroup>
+        <col style="width: 10%;">
+        <col style="width: 90%;">
+      </colgroup>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>艦名</td><td><input type="text" name="name" value="<%= data.name %>"></td></tr>
+      <tr><td>艦種</td><td><input type="text" name="type" value="<%= data.type %>"></td></tr>
+      <tr><td>級名</td><td><input type="text" name="class" value="<%= data.class %>"></td></tr>
+      <tr><td>進水日</td><td><input type="text" name="launched" value="<%= data.launched %>"></td></tr>
+      <tr><td>就役日</td><td><input type="text" name="commisioned" value="<%= data.commisioned %>"></td></tr>
+      <tr><td>排水量</td><td><input type="text" name="displacement" value="<%= data.displacement %>"></td></tr>
+      <tr><td>機関出力</td><td><input type="text" name="shp" value="<%= data.shp %>"></td></tr>
+      <tr><td>特記事項</td><td><textarea class="explanation" type="text" size = "15" name="explanation" ><%= data.explanation %></textarea></td></tr>
+    </table>
+    <input type="submit" values="登録">
+  </form>
+  <a href="/ships/">艦艇一覧に戻る</a>
+</body>
+</html>

@@ -8,7 +8,8 @@ stateDiagram-v2
     各システム詳細表示 --> 各システム一覧Page:一覧へ戻る
     各システム一覧Page --> 各システム削除画面:削除ボタン
     各システム削除画面 --> 各システム一覧Page:一覧へ戻る
-    各システム一覧Page --> 編集画面:新規作成ボタン
+    各システム一覧Page -->  新規追加:新規追加
+    新規追加 --> 新規追加登録:新規追加登録
     各システム削除画面 --> 詳細削除画面:項目からリンク
     各システム詳細表示 --> 編集画面:編集ボタン
     各システム詳細表示 --> 詳細削除画面:削除ボタン
@@ -16,6 +17,7 @@ stateDiagram-v2
     編集画面 --> 登録
     詳細削除画面 --> 登録
     登録 --> 各システム一覧Page
+    新規追加登録 --> 各システム一覧Page
 ```
 
 | Page名 | 説明 | URL 
@@ -24,8 +26,9 @@ stateDiagram-v2
 | 各システム一覧Page | 項目一覧と小さい説明が表形式で表示されているページ．<br> 項目名をクリックして各項目ごとのページに入れる． <br> ここがシステムごとの基盤ページ．| /{system n}
 | 各システム詳細表示 | 各システムの項目別詳細ページ．項目の数だけ作る．<br>一覧ページでは表示されない項目も表示する． | /{system n}/{m}
 | 各システム削除画面 | 項目一覧からどれを削除するのか決めるページ．<br>一覧ページから直接飛ぶ | /{system n}/delete
-| 編集画面 | 各項目ごとにどう変更するページ．<br>追加時は，まっさらなページを作成し，編集画面で入力する形になる． | /{system n}/{m}/edit
+| 編集画面 | 各項目ごとにどう変更するページ． | /{system n}/{m}/edit
 | 詳細削除画面 | 項目別の削除画面．ここでの操作を持って削除とする． | /{system n}/{m}/delete
+新規追加 | 新規追加をし，postへ繋げる | /{system n}/create
 登録 | 更新内容を登録する | /{system n}/{m}/update
 
 {system n}は各システムの名称を表す．
@@ -78,9 +81,9 @@ ejsファイルはエンジンのデフォルトの仕様により，web_p_repor
 | - | - |
 /ships | ships.ejs
 /ships/{n} | ships_detail.ejs
-/ships/delete | ships_delete.ejs
 /ships/{n}/edit | ships_edit.ejs
 /ships/{n}/delete | ships_detail_delete.ejs
+/ships/create | ships_new.ejs
 
 それぞれapp.getを用いてJSONファイルの中身を参照しながら表示する．
 また新規作成と登録はapp.postメソッドを用いる．（そのため，元のJSONファイルは書き変わらない）
@@ -101,6 +104,7 @@ ejsファイルはエンジンのデフォルトの仕様により，web_p_repor
 言わずと知れた戦艦大和（略）
 
 編集
+削除
 一覧に戻る
 ```
 という形式で，特記事項は表から独立させ文章として記述する．残りの項目はtableとして表示．「編集」と「一覧に戻る」はそれぞれ`/ships/3/edit`と`/ships`に遷移する．
@@ -149,7 +153,6 @@ ejsファイルはエンジンのデフォルトの仕様により，web_p_repor
 | - | - |
 /euros | euros.ejs
 /euros/{n} | euros_detail.ejs
-/euros/delete | euros_delete.ejs
 /euros/{n}/edit | euros_edit.ejs
 /euros/{n}/delete | euros_detail_delete.ejs
 
@@ -174,6 +177,7 @@ EU加盟の可否   N
 正式名称が長い，国歌がよく変わる国．非成文憲法国家の代表例（略）
 
 編集
+削除
 一覧に戻る
 ```
 
@@ -215,7 +219,6 @@ ejsファイルはエンジンのデフォルトの仕様により，web_p_repor
 | - | - |
 /shinkansen | shinkansen.ejs
 /shinkansen/{n} | shinkansen_detail.ejs
-/shinkansen/delete | shinkansen_delete.ejs
 /shinkansen/{n}/edit | shinkansen_edit.ejs
 /shinkansen/{n}/delete | shinkansen_detail_delete.ejs
 
@@ -236,5 +239,6 @@ ships，eurosから特記事項を削除したものとほとんど同じであ�
 現況　計画失効
 
 編集
+削除
 一覧に戻る
 ```
