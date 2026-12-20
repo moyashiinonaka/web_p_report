@@ -126,7 +126,7 @@ EU加盟の可否(EU) | EUに属しているか否か．Y/Nで表記
 特記事項(explanation) | 特記事項があれば
 
 ### データ構造
-国家が40を超えて非常に多いため，shipsと同様にJSONファイルは独立し，.jsファイルで`require()`を用いて呼び出すことにする．
+国家が40を超えて非常に多いため，shipsと同様にJSONファイルは独立し，app.jsファイルで`require()`を用いて呼び出すことにする．
 JSONファイルの中身は以下のようになる
 
 例として連合王国（イギリスのこと）を挙げる
@@ -167,6 +167,67 @@ EU加盟の可否   N
 
 特記事項
 正式名称が長い，国歌がよく変わる国．非成文憲法国家の代表例（略）
+
+編集
+一覧に戻る
 ```
 
-## システム3()
+## システム3(shinkansen)
+全国新幹線鉄道整備法に基づく，計画された整備新幹線の一覧．
+### 表示するべき内容
+一覧ページ | |
+| - | - |
+名前(name) | 路線名
+地方(region) | 主に何地方を経由するか
+現況(situation) | 供用中・事業中・未着工・計画失効のいずれか
+
+詳細ページ || 
+| -| -|
+名前(name) | 路線名
+起点(sta_point) | 起点
+終点(end_point) | 終点
+地方(region) | 主に何地方を経由するか
+主な経由地(way_point) | 主な経由地
+現況(situation) | 現況
+
+### データ構造
+ships，eurosと同様にJSONファイルは独立し，app.jsファイルで`require()`を用いて呼び出すことにする．
+JSONファイルの中身は以下のようになる
+
+例として成田新幹線を挙げる
+```
+[...{"name":"成田新幹線","sta_point":"東京","end_point":"成田","region":"関東","way_point":"千葉ニュータウン","situation":"計画失効"},...]
+```
+
+この成田新幹線の項目が2行目(0始まり)にある場合，`中略/shinkansen/2`にアクセスすると詳細ページになる．JSONファイルはpublicフォルダ内に置き，shinkansen.jsonとする．
+
+### HTTPメソッドによるデータの取得とejsファイルについて
+ships，eurosと大きくは変わらない．
+ejsファイルはエンジンのデフォルトの仕様により，web_p_reportフォルダ内のviewsフォルダに格納する．
+|URL|ejsファイル|
+| - | - |
+/shinkansen | shinkansen.ejs
+/shinkansen/{n} | shinkansen_detail.ejs
+/shinkansen/delete | shinkansen_delete.ejs
+/shinkansen/{n}/edit | shinkansen_edit.ejs
+/shinkansen/{n}/delete | shinkansen_detail_delete.ejs
+
+それぞれapp.getを用いてJSONファイルの中身を参照しながら表示する．
+また新規作成と登録はapp.postメソッドを用いる．（そのため，元のJSONファイルは書き変わらない）
+は書き変わらない）
+ページの新規作成時は，app.postを用いてからのページを作り，そこを編集する形式とする．
+
+### 詳細ページのレイアウト
+ships，eurosから特記事項を削除したものとほとんど同じである
+```
+成田新幹線の詳細
+
+起点　東京
+終点　成田
+地方　関東
+主な経由地　千葉ニュータウン
+現況　計画失効
+
+編集
+一覧に戻る
+```

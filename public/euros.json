@@ -1,12 +1,22 @@
 [
     {
-        "name":"",
-        "regione":"",
-        "captal":"",
+        "name":"グレートブリテン及び北アイルランド連合王国",
+        "regione":"西洋",
+        "captal":"ロンドン",
+        "anthem":"神よ国王陛下を護り給え",
+        "EU":"N",
+        "currency":"UKポンド",
+        "language":"英語",
+        "explanation":""
+    },
+    {
+        "name":"アイルランド",
+        "regione":"西洋",
+        "captal":"ダブリン",
         "anthem":"",
-        "EU":"",
+        "EU":"Y",
         "currency":"",
-        "language":"",
+        "language":"英語，アイルランド語",
         "explanation":""
     }
 ]
