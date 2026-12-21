@@ -33,6 +33,10 @@ app.get("/shinkansen",(req,res) =>{
   res.render('shinkansen',{data:shinkansen});
 });
 
+app.get("/shinkansen/delete",(req,res) =>{
+  res.render('shinkansen_delete',{data:shinkansen});
+});
+
 app.get("/ships/create", (req, res) => {
   res.render('ships_new');
 });
@@ -75,6 +79,7 @@ app.post("/ships/:number/update", (req, res) => {
   ships[req.params.number].name = req.body.name;
   ships[req.params.number].type = req.body.type;
   ships[req.params.number].class = req.body.class;
+  ships[req.params.number].launched = req.body.launched;
   ships[req.params.number].commisioned = req.body.commisioned;
   ships[req.params.number].displacement = req.body.displacement;
   ships[req.params.number].shp = req.body.shp;
@@ -105,12 +110,12 @@ app.post("/euros", (req, res) => {
   const name = req.body.name;
   const regione = req.body.regione;
   const captales = req.body.captal;
-  const launched = req.body.launched;
+  const language = req.body.language;
   const anthem = req.body.anthem;
   const EU = req.body.EU;
   const currency = req.body.currency;
   const explanation = req.body.explanation;
-  euros.push( { "name":name, "regione":regione, "captal":captales, "launched":launched, "anthem":anthem, "EU":EU, "currency":currency, "explanation":explanation } );
+  euros.push( { "name":name, "regione":regione, "captal":captales, "language":language, "anthem":anthem, "EU":EU, "currency":currency, "explanation":explanation } );
   console.log( euros );
   res.render('euros', {data: euros} );
 });
@@ -123,8 +128,8 @@ app.get("/euros/:number/edit", (req, res) => {
 
 // Update
 app.post("/euros/:number/update", (req, res) => {
-  euros[req.params.number].code = req.body.code;
   euros[req.params.number].name = req.body.name;
+  euros[req.params.number].regione = req.body.regione;
   euros[req.params.number].captal = req.body.captal;
   euros[req.params.number].anthem = req.body.anthem;
   euros[req.params.number].EU = req.body.EU;
@@ -133,6 +138,55 @@ app.post("/euros/:number/update", (req, res) => {
   euros[req.params.number].explanation = req.body.explanation;
   console.log( euros );
   res.redirect('/euros' );
+});
+
+// ここからshinkansen
+
+app.get("/shinkansen/create", (req, res) => {
+  res.render('shinkansen_new');
+});
+
+app.get("/shinkansen/:number",(req,res) =>{
+  const number = req.params.number;
+  const detail = shinkansen[number];
+  res.render('shinkansen_detail',{data:detail, number:number});
+});
+
+app.get("/shinkansen/:number/delete", (req, res) => {
+  shinkansen.splice( req.params.number, 1 );
+  res.redirect('/shinkansen' );
+});
+
+app.post("/shinkansen", (req, res) => {
+  console.log(req.body);
+  const name = req.body.name;
+  const sta_point = req.body.sta_point;
+  const end_pointes = req.body.end_point;
+  const regione = req.body.regione;
+  const way_point = req.body.way_point;
+  const situation = req.body.situation;
+  shinkansen.push( { "name":name, "sta_point":sta_point, "end_point":end_pointes, "regione":regione, "way_point":way_point, "situation":situation } );
+  console.log( shinkansen );
+  res.render('shinkansen', {data: shinkansen} );
+});
+
+app.get("/shinkansen/:number/edit", (req, res) => {
+  const number = req.params.number;
+  const detail = shinkansen[ number ];
+  res.render('shinkansen_edit', {data: detail,number: number} );
+});
+
+// Update
+app.post("/shinkansen/:number/update", (req, res) => {
+  shinkansen[req.params.number].name = req.body.name;
+  shinkansen[req.params.number].sta_point = req.body.sta_point;
+  shinkansen[req.params.number].end_point = req.body.end_point;
+  shinkansen[req.params.number].end_regione = req.body.regione;
+  shinkansen[req.params.number].way_point = req.body.way_point;
+  shinkansen[req.params.number].situation = req.body.situation;
+
+  console.log( shinkansen );
+  res.redirect('/shinkansen' );
 });
 
 app.listen(8080, () => console.log("Example app listening on port 8080!"));

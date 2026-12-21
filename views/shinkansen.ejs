@@ -1,0 +1,38 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>整備新幹線の一覧</title>
+  <style>
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #6b7280; padding: 6px 12px; }
+    tbody tr:nth-child(even) { background: #f3f4f6; }
+  </style>
+</head>
+<body>
+  <h2>整備新幹線の一覧</h2>
+  <table>
+    <thread>
+        <tr>
+            <th>名前</th>
+            <th>地方</th>
+            <th>現況</th>
+        </tr>
+    </thread>
+    <tbody>
+        <% let number = 0 %>
+        <% for( let row of data ) { %>
+        <tr>
+            <td><a href="/shinkansen/<%= number %>"><%= row.name %></a></td>
+            <td><%= row.regione %></td>
+            <td><%= row.situation %></td>
+        </tr>
+        <% number += 1 %>
+      <% } %>
+    </tbody>
+  </table>
+  <a href="/shinkansen/create">新規作成</a><br>
+  <a href="/shinkansen/delete">削除</a><br>
+  <a href="/">Homeへ戻る</a>
+</body>
+</html>

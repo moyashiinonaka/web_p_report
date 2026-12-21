@@ -1,0 +1,36 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>欧州一覧の艦艇削除</title>
+  <style>
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #6b7280; padding: 6px 12px; }
+    tbody tr:nth-child(even) { background: #f3f4f6; }
+  </style>
+</head>
+<body>
+  <h2>欧州国家一覧削除ページ</h2>
+  <table>
+    <thread>
+        <tr>
+            <th>名前</th>
+            <th>艦種</th>
+            <th>級名</th>
+        </tr>
+    </thread>
+    <tbody>
+        <% let number = 0 %>
+        <% for( let row of data ) { %>
+        <tr>
+            <td><a href="/euros/<%= number %>/delete" onclick="return confirm('本当に削除しますか？');"><%= row.name %></a></td>
+            <td><%= row.regione %></td>
+            <td><%= row.captal %></td>
+        </tr>
+        <% number += 1 %>
+      <% } %>
+    </tbody>
+  </table>
+  <a href="/euros">一覧ページ</a>
+</body>
+</html>

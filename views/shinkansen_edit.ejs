@@ -1,0 +1,37 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+  <style>
+  .explanation{
+    width: 100%;
+    height: 24em;
+  }
+  table { border-collapse: collapse; width: 80%;}
+    th, td { border: 1px solid #6b7280; padding: 6px 12px; }
+    tbody tr:nth-child(even) { background: #f3f4f6; }
+  
+  </style>
+</head>
+<body>
+  <h2><%= data.name %>の編集</h2>
+  <form action="/shinkansen/<%= number %>/update" method="POST">
+    <table>
+      <colgroup>
+        <col style="width: 10%;">
+        <col style="width: 90%;">
+      </colgroup>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>名前</td><td><input type="text" name="name" value="<%= data.name %>"></td></tr>
+      <tr><td>起点</td><td><input type="text" name="sta_point" value="<%= data.sta_point %>"></td></tr>
+      <tr><td>終点</td><td><input type="text" name="end_point" value="<%= data.end_point %>"></td></tr>
+      <tr><td>地方</td><td><input type="text" name="regione" value="<%= data.regione %>"></td></tr>
+      <tr><td>主な経由地</td><td><input type="text" name="way_point" value="<%= data.way_point %>"></td></tr>
+      <tr><td>現況</td><td><input type="text" name="situation" value="<%= data.situation %>"></td></tr>
+    </table>
+    <input type="submit" values="登録">
+  </form>
+  <a href="/shinkansen/">艦艇一覧に戻る</a>
+</body>
+</html>

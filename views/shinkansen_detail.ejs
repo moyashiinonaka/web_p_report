@@ -1,0 +1,30 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+  <style>
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #6b7280; padding: 6px 12px; }
+    tbody tr:nth-child(even) { background: #f3f4f6; }
+  </style>
+</head>
+<body>
+  <h2><%= data.name %>の詳細</h2>
+  <table>
+    <thread>
+        <tr><th>項目</th><th>データ</th></tr>
+    </thread>
+    <tbody>
+        <tr><td>名前</td><td><%= data.name %></td></tr>
+        <tr><td>起点</td><td><%= data.sta_point %></td></tr>
+        <tr><td>終点</td><td><%= data.end_point %></td></tr>
+        <tr><td>地方</td><td><%= data.regione %></td></tr>
+        <tr><td>主な経由地</td><td><%= data.way_point %></td></tr>
+        <tr><td>現況</td><td><%= data.situation %></td></tr>
+    </tbody>
+  </table>
+  <a href="/shinkansen/<%= number %>/edit">編集</a>
+  <a href="/shinkansen">新幹線一覧に戻る</a>
+</body>
+</html>
