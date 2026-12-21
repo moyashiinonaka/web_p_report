@@ -1,0 +1,39 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+  <style>
+  .explanation{
+    width: 100%;
+    height: 24em;
+  }
+  table { border-collapse: collapse; width: 80%;}
+    th, td { border: 1px solid #6b7280; padding: 6px 12px; }
+    tbody tr:nth-child(even) { background: #f3f4f6; }
+  
+  </style>
+</head>
+<body>
+  <h2><%= data.name %>の編集</h2>
+  <form action="/euros/<%= number %>/update" method="POST">
+    <table>
+      <colgroup>
+        <col style="width: 20%;">
+        <col style="width: 80%;">
+      </colgroup>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>国名</td><td><input type="text" name="name" value="<%= data.name %>"></td></tr>
+      <tr><td>地域</td><td><input type="text" name="region" value="<%= data.regione %>"></td></tr>
+      <tr><td>首都</td><td><input type="text" name="captal" value="<%= data.captal %>"></td></tr>
+      <tr><td>国歌</td><td><input type="text" name="anthem" value="<%= data.anthem %>"></td></tr>
+      <tr><td>EU加盟の可否</td><td><input type="text" name="EU" value="<%= data.EU %>"></td></tr>
+      <tr><td>通貨</td><td><input type="text" name="currency" value="<%= data.currency %>"></td></tr>
+      <tr><td>公用語</td><td><input type="text" name="language" value="<%= data.language %>"></td></tr>
+      <tr><td>特記事項</td><td><textarea class="explanation" type="text" size = "15" name="explanation" ><%= data.explanation %></textarea></td></tr>
+    </table>
+    <input type="submit" values="登録">
+  </form>
+  <a href="/euros/">欧州国家一覧に戻る</a>
+</body>
+</html>

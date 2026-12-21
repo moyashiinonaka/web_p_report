@@ -25,6 +25,10 @@ app.get("/euros",(req,res) =>{
   res.render('euros',{data:euros});
 });
 
+app.get("/euros/delete",(req,res) =>{
+  res.render('euros_delete',{data:euros});
+});
+
 app.get("/shinkansen",(req,res) =>{
   res.render('shinkansen',{data:shinkansen});
 });
@@ -69,6 +73,7 @@ app.get("/ships/:number/edit", (req, res) => {
 app.post("/ships/:number/update", (req, res) => {
   ships[req.params.number].code = req.body.code;
   ships[req.params.number].name = req.body.name;
+  ships[req.params.number].type = req.body.type;
   ships[req.params.number].class = req.body.class;
   ships[req.params.number].commisioned = req.body.commisioned;
   ships[req.params.number].displacement = req.body.displacement;
@@ -76,6 +81,58 @@ app.post("/ships/:number/update", (req, res) => {
   ships[req.params.number].explanation = req.body.explanation;
   console.log( ships );
   res.redirect('/ships' );
+});
+
+// ここからeuros
+
+app.get("/euros/create", (req, res) => {
+  res.render('euros_new');
+});
+
+app.get("/euros/:number",(req,res) =>{
+  const number = req.params.number;
+  const detail = euros[number];
+  res.render('euros_deteil',{data:detail, number:number});
+});
+
+app.get("/euros/:number/delete", (req, res) => {
+  euros.splice( req.params.number, 1 );
+  res.redirect('/euros' );
+});
+
+app.post("/euros", (req, res) => {
+  console.log(req.body);
+  const name = req.body.name;
+  const regione = req.body.regione;
+  const captales = req.body.captal;
+  const launched = req.body.launched;
+  const anthem = req.body.anthem;
+  const EU = req.body.EU;
+  const currency = req.body.currency;
+  const explanation = req.body.explanation;
+  euros.push( { "name":name, "regione":regione, "captal":captales, "launched":launched, "anthem":anthem, "EU":EU, "currency":currency, "explanation":explanation } );
+  console.log( euros );
+  res.render('euros', {data: euros} );
+});
+
+app.get("/euros/:number/edit", (req, res) => {
+  const number = req.params.number;
+  const detail = euros[ number ];
+  res.render('euros_edit', {data: detail,number: number} );
+});
+
+// Update
+app.post("/euros/:number/update", (req, res) => {
+  euros[req.params.number].code = req.body.code;
+  euros[req.params.number].name = req.body.name;
+  euros[req.params.number].captal = req.body.captal;
+  euros[req.params.number].anthem = req.body.anthem;
+  euros[req.params.number].EU = req.body.EU;
+  euros[req.params.number].currency = req.body.currency;
+  euros[req.params.number].language = req.body.language;
+  euros[req.params.number].explanation = req.body.explanation;
+  console.log( euros );
+  res.redirect('/euros' );
 });
 
 app.listen(8080, () => console.log("Example app listening on port 8080!"));

@@ -1,22 +1,452 @@
 [
     {
-        "name":"グレートブリテン及び北アイルランド連合王国",
-        "regione":"西洋",
-        "captal":"ロンドン",
-        "anthem":"神よ国王陛下を護り給え",
-        "EU":"N",
-        "currency":"UKポンド",
-        "language":"英語",
-        "explanation":""
+        "name": "グレートブリテン及び北アイルランド連合王国",
+        "regione": "西欧",
+        "captal": "ロンドン",
+        "anthem": "神よ国王陛下を護り給え",
+        "EU": "N",
+        "currency": "UKポンド",
+        "language": "英語",
+        "explanation": ""
     },
     {
-        "name":"アイルランド",
-        "regione":"西洋",
-        "captal":"ダブリン",
-        "anthem":"",
-        "EU":"Y",
-        "currency":"",
-        "language":"英語，アイルランド語",
-        "explanation":""
+        "name": "アイルランド",
+        "regione": "西欧",
+        "captal": "ダブリン",
+        "anthem": "兵士の歌",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "英語，アイルランド語",
+        "explanation": ""
+    },
+    {
+        "name": "フランス共和国",
+        "regione": "西欧",
+        "captal": "パリ",
+        "anthem": "ラ・マルセイエーズ",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "フランス語",
+        "explanation": ""
+    },
+    {
+        "name": "オランダ王国",
+        "regione": "西欧",
+        "captal": "アムステルダム",
+        "anthem": "ヴィルヘルムス",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "オランダ語",
+        "explanation": ""
+    },
+    {
+        "name": "ベルギー王国",
+        "regione": "西欧",
+        "captal": "ブリュッセル",
+        "anthem": "ブラバントの歌",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "オランダ語，フランス語，ドイツ語",
+        "explanation": ""
+    },
+    {
+        "name": "ルクセンブルク大公国",
+        "regione": "西欧",
+        "captal": "ルクセンブルク",
+        "anthem": "我が祖国",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "ルクセンブルク語，フランス語，ドイツ語",
+        "explanation": ""
+    },
+    {
+        "name": "モナコ公国",
+        "regione": "西欧",
+        "captal": "モナコ",
+        "anthem": "モナコ国歌",
+        "EU": "N",
+        "currency": "ユーロ",
+        "language": "フランス語",
+        "explanation": ""
+    },
+    {
+        "name": "ドイツ連邦共和国",
+        "regione": "中欧",
+        "captal": "ベルリン",
+        "anthem": "ドイツの歌",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "ドイツ語",
+        "explanation": ""
+    },
+    {
+        "name": "スイス連邦",
+        "regione": "中欧",
+        "captal": "ベルン",
+        "anthem": "スイス賛歌",
+        "EU": "N",
+        "currency": "スイス・フラン",
+        "language": "ドイツ語，フランス語，イタリア語，ロマンシュ語",
+        "explanation": ""
+    },
+    {
+        "name": "リヒテンシュタイン公国",
+        "regione": "中欧",
+        "captal": "ファドゥーツ",
+        "anthem": "若きライン川の上流に",
+        "EU": "N",
+        "currency": "スイス・フラン",
+        "language": "ドイツ語",
+        "explanation": ""
+    },
+    {
+        "name": "オーストリア共和国",
+        "regione": "中欧",
+        "captal": "ウィーン",
+        "anthem": "山岳の国、大河の国",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "ドイツ語",
+        "explanation": ""
+    },
+    {
+        "name": "ポーランド共和国",
+        "regione": "中欧",
+        "captal": "ワルシャワ",
+        "anthem": "ドンブロフスキのマズルカ",
+        "EU": "Y",
+        "currency": "ズウォティ",
+        "language": "ポーランド語",
+        "explanation": ""
+    },
+    {
+        "name": "チェコ共和国",
+        "regione": "中欧",
+        "captal": "プラハ",
+        "anthem": "我が家は何処",
+        "EU": "Y",
+        "currency": "チェコ・コルナ",
+        "language": "チェコ語",
+        "explanation": ""
+    },
+    {
+        "name": "スロバキア共和国",
+        "regione": "中欧",
+        "captal": "ブラチスラバ",
+        "anthem": "稲妻がタトラの上を過ぎ去り",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "スロバキア語",
+        "explanation": ""
+    },
+    {
+        "name": "ハンガリー",
+        "regione": "中欧",
+        "captal": "ブダペスト",
+        "anthem": "賛歌",
+        "EU": "Y",
+        "currency": "フォリント",
+        "language": "ハンガリー語",
+        "explanation": ""
+    },
+    {
+        "name": "デンマーク王国",
+        "regione": "北欧",
+        "captal": "コペンハーゲン",
+        "anthem": "麗しき国",
+        "EU": "Y",
+        "currency": "デンマーク・クローネ",
+        "language": "デンマーク語",
+        "explanation": ""
+    },
+    {
+        "name": "ノルウェー王国",
+        "regione": "北欧",
+        "captal": "オスロ",
+        "anthem": "我らこの国を愛す",
+        "EU": "N",
+        "currency": "ノルウェー・クローネ",
+        "language": "ノルウェー語",
+        "explanation": ""
+    },
+    {
+        "name": "スウェーデン王国",
+        "regione": "北欧",
+        "captal": "ストックホルム",
+        "anthem": "古き自由な北の国",
+        "EU": "Y",
+        "currency": "スウェーデン・クローナ",
+        "language": "スウェーデン語",
+        "explanation": ""
+    },
+    {
+        "name": "フィンランド共和国",
+        "regione": "北欧",
+        "captal": "ヘルシンキ",
+        "anthem": "我等の地",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "フィンランド語，スウェーデン語",
+        "explanation": ""
+    },
+    {
+        "name": "アイスランド",
+        "regione": "北欧",
+        "captal": "レイキャビク",
+        "anthem": "賛歌",
+        "EU": "N",
+        "currency": "アイスランド・クローナ",
+        "language": "アイスランド語",
+        "explanation": ""
+    },
+    {
+        "name": "エストニア共和国",
+        "regione": "北欧",
+        "captal": "タリン",
+        "anthem": "我が祖国、我が誇りと喜び",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "エストニア語",
+        "explanation": ""
+    },
+    {
+        "name": "ラトビア共和国",
+        "regione": "北欧",
+        "captal": "リガ",
+        "anthem": "神よ、ラトビアを祝福し給え",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "ラトビア語",
+        "explanation": ""
+    },
+    {
+        "name": "リトアニア共和国",
+        "regione": "北欧",
+        "captal": "ビリニュス",
+        "anthem": "国民賛歌",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "リトアニア語",
+        "explanation": ""
+    },
+    {
+        "name": "ポルトガル共和国",
+        "regione": "南欧",
+        "captal": "リスボン",
+        "anthem": "ポルトガルの歌",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "ポルトガル語",
+        "explanation": ""
+    },
+    {
+        "name": "スペイン王国",
+        "regione": "南欧",
+        "captal": "マドリード",
+        "anthem": "国王行進曲",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "スペイン語",
+        "explanation": ""
+    },
+    {
+        "name": "アンドラ公国",
+        "regione": "南欧",
+        "captal": "アンドラ・ラ・ベリャ",
+        "anthem": "偉大なるシャルルマーニュ",
+        "EU": "N",
+        "currency": "ユーロ",
+        "language": "カタルーニャ語",
+        "explanation": ""
+    },
+    {
+        "name": "イタリア共和国",
+        "regione": "南欧",
+        "captal": "ローマ",
+        "anthem": "イタリア人達の歌",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "イタリア語",
+        "explanation": ""
+    },
+    {
+        "name": "サンマリノ共和国",
+        "regione": "南欧",
+        "captal": "サンマリノ",
+        "anthem": "共和国の国歌",
+        "EU": "N",
+        "currency": "ユーロ",
+        "language": "イタリア語",
+        "explanation": ""
+    },
+    {
+        "name": "バチカン市国",
+        "regione": "南欧",
+        "captal": "バチカン",
+        "anthem": "教皇賛歌",
+        "EU": "N",
+        "currency": "ユーロ",
+        "language": "イタリア語，ラテン語",
+        "explanation": ""
+    },
+    {
+        "name": "マルタ共和国",
+        "regione": "南欧",
+        "captal": "バレッタ",
+        "anthem": "マルタ賛歌",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "マルタ語，英語",
+        "explanation": ""
+    },
+    {
+        "name": "スロベニア共和国",
+        "regione": "南欧",
+        "captal": "リュブリャナ",
+        "anthem": "祝杯",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "スロベニア語",
+        "explanation": ""
+    },
+    {
+        "name": "クロアチア共和国",
+        "regione": "南欧",
+        "captal": "ザグレブ",
+        "anthem": "我らの美しき祖国",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "クロアチア語",
+        "explanation": ""
+    },
+    {
+        "name": "ボスニア・ヘルツェゴビナ",
+        "regione": "南欧",
+        "captal": "サラエボ",
+        "anthem": "ボスニア・ヘルツェゴビナ国歌",
+        "EU": "N",
+        "currency": "兌換マルク",
+        "language": "ボスニア語，セルビア語，クロアチア語",
+        "explanation": ""
+    },
+    {
+        "name": "セルビア共和国",
+        "regione": "南欧",
+        "captal": "ベオグラード",
+        "anthem": "正義の神",
+        "EU": "N",
+        "currency": "セルビア・ディナール",
+        "language": "セルビア語",
+        "explanation": ""
+    },
+    {
+        "name": "モンテネグロ",
+        "regione": "南欧",
+        "captal": "ポドゴリツァ",
+        "anthem": "五月の明るい夜明け",
+        "EU": "N",
+        "currency": "ユーロ",
+        "language": "モンテネグロ語",
+        "explanation": ""
+    },
+    {
+        "name": "アルバニア共和国",
+        "regione": "南欧",
+        "captal": "ティラナ",
+        "anthem": "旗への賛歌",
+        "EU": "N",
+        "currency": "レク",
+        "language": "アルバニア語",
+        "explanation": ""
+    },
+    {
+        "name": "北マケドニア共和国",
+        "regione": "南欧",
+        "captal": "スコピエ",
+        "anthem": "今日、マケドニアの上に",
+        "EU": "N",
+        "currency": "マケドニア・デナール",
+        "language": "マケドニア語，アルバニア語",
+        "explanation": ""
+    },
+    {
+        "name": "ギリシャ共和国",
+        "regione": "南欧",
+        "captal": "アテネ",
+        "anthem": "自由への賛歌",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "ギリシャ語",
+        "explanation": ""
+    },
+    {
+        "name": "キプロス共和国",
+        "regione": "南欧",
+        "captal": "ニコシア",
+        "anthem": "自由への賛歌",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "ギリシャ語，トルコ語",
+        "explanation": ""
+    },
+    {
+        "name": "ロシア連邦",
+        "regione": "東欧",
+        "captal": "モスクワ",
+        "anthem": "ロシア連邦国歌",
+        "EU": "N",
+        "currency": "ロシア・ルーブル",
+        "language": "ロシア語",
+        "explanation": ""
+    },
+    {
+        "name": "ベラルーシ共和国",
+        "regione": "東欧",
+        "captal": "ミンスク",
+        "anthem": "我らベラルーシ人",
+        "EU": "N",
+        "currency": "ベラルーシ・ルーブル",
+        "language": "ベラルーシ語，ロシア語",
+        "explanation": ""
+    },
+    {
+        "name": "ウクライナ",
+        "regione": "東欧",
+        "captal": "キーウ",
+        "anthem": "ウクライナの栄光は滅びず",
+        "EU": "N",
+        "currency": "フリヴニャ",
+        "language": "ウクライナ語",
+        "explanation": ""
+    },
+    {
+        "name": "モルドバ共和国",
+        "regione": "東欧",
+        "captal": "キシナウ",
+        "anthem": "我らの言葉",
+        "EU": "N",
+        "currency": "モルドバ・レウ",
+        "language": "ルーマニア語",
+        "explanation": ""
+    },
+    {
+        "name": "ルーマニア",
+        "regione": "東欧",
+        "captal": "ブカレスト",
+        "anthem": "目覚めよ、ルーマニア人!",
+        "EU": "Y",
+        "currency": "ルーマニア・レウ",
+        "language": "ルーマニア語",
+        "explanation": ""
+    },
+    {
+        "name": "ブルガリア共和国",
+        "regione": "東欧",
+        "captal": "ソフィア",
+        "anthem": "愛しき祖国",
+        "EU": "Y",
+        "currency": "ユーロ",
+        "language": "ブルガリア語",
+        "explanation": ""
     }
 ]

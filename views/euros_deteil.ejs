@@ -1,0 +1,33 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+  <style>
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #6b7280; padding: 6px 12px; }
+    tbody tr:nth-child(even) { background: #f3f4f6; }
+  </style>
+</head>
+<body>
+  <h2><%= data.name %>の詳細</h2>
+  <table>
+    <thread>
+        <tr><th>項目</th><th>データ</th></tr>
+    </thread>
+    <tbody>
+        <tr><td>国名</td><td><%= data.name %></td></tr>
+        <tr><td>地域</td><td><%= data.regione %></td></tr>
+        <tr><td>首都</td><td><%= data.captal %></td></tr>
+        <tr><td>国歌</td><td><%= data.anthem %></td></tr>
+        <tr><td>EU加盟の可否</td><td><%= data.EU %></td></tr>
+        <tr><td>通貨</td><td><%= data.currency %></td></tr>
+        <tr><td>公用語</td><td><%= data.language %></td></tr>
+    </tbody>
+  </table>
+  <h3>特記事項</h3>
+  <%= data.explanation %><br>
+  <a href="/euros/<%= number %>/edit">編集</a>
+  <a href="/euros">欧州国家一覧に戻る</a>
+</body>
+</html>
