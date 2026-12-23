@@ -1,4 +1,4 @@
-# 仕様書(app.js)
+# 開発者向け仕様書(app.js)
 ## サイト構造
 ``` mermaid
 stateDiagram-v2
