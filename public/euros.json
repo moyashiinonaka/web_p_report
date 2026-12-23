@@ -7,7 +7,7 @@
         "EU": "N",
         "currency": "UKポンド",
         "language": "英語",
-        "explanation": ""
+        "explanation": "西欧の立憲君主制．非成文憲法の代表例．G7が一角"
     },
     {
         "name": "アイルランド",
@@ -27,7 +27,7 @@
         "EU": "Y",
         "currency": "ユーロ",
         "language": "フランス語",
-        "explanation": ""
+        "explanation": "G7が一角，半大統領制の代表例．"
     },
     {
         "name": "オランダ王国",
@@ -37,7 +37,7 @@
         "EU": "Y",
         "currency": "ユーロ",
         "language": "オランダ語",
-        "explanation": ""
+        "explanation": "ベネルクスが一角．"
     },
     {
         "name": "ベルギー王国",
@@ -47,7 +47,7 @@
         "EU": "Y",
         "currency": "ユーロ",
         "language": "オランダ語，フランス語，ドイツ語",
-        "explanation": ""
+        "explanation": "ベネルクスが一角．EU本部がある．"
     },
     {
         "name": "ルクセンブルク大公国",
@@ -57,7 +57,7 @@
         "EU": "Y",
         "currency": "ユーロ",
         "language": "ルクセンブルク語，フランス語，ドイツ語",
-        "explanation": ""
+        "explanation": "ベネルクスが一角．一人当たりGDP世界一"
     },
     {
         "name": "モナコ公国",
@@ -67,7 +67,7 @@
         "EU": "N",
         "currency": "ユーロ",
         "language": "フランス語",
-        "explanation": ""
+        "explanation": "モンテカルロ法の聖地"
     },
     {
         "name": "ドイツ連邦共和国",
@@ -77,7 +77,7 @@
         "EU": "Y",
         "currency": "ユーロ",
         "language": "ドイツ語",
-        "explanation": ""
+        "explanation": "G7が一角．象徴大統領制の代表例．"
     },
     {
         "name": "スイス連邦",
@@ -87,7 +87,7 @@
         "EU": "N",
         "currency": "スイス・フラン",
         "language": "ドイツ語，フランス語，イタリア語，ロマンシュ語",
-        "explanation": ""
+        "explanation": "永世中立国．国連にも長らく加盟してなかった．"
     },
     {
         "name": "リヒテンシュタイン公国",
@@ -97,7 +97,7 @@
         "EU": "N",
         "currency": "スイス・フラン",
         "language": "ドイツ語",
-        "explanation": ""
+        "explanation": "神聖ローマ帝国諸侯の生き残り．スイスの経済圏に組み込まれている．二重内陸国．国歌のメロディーがイギリスと同じ．"
     },
     {
         "name": "オーストリア共和国",
@@ -167,7 +167,7 @@
         "EU": "N",
         "currency": "ノルウェー・クローネ",
         "language": "ノルウェー語",
-        "explanation": ""
+        "explanation": "ノーベル平和賞が授与される国．"
     },
     {
         "name": "スウェーデン王国",
@@ -177,7 +177,7 @@
         "EU": "Y",
         "currency": "スウェーデン・クローナ",
         "language": "スウェーデン語",
-        "explanation": ""
+        "explanation": "平和賞以外のノーベル賞が授与される国．"
     },
     {
         "name": "フィンランド共和国",
@@ -267,7 +267,7 @@
         "EU": "Y",
         "currency": "ユーロ",
         "language": "イタリア語",
-        "explanation": ""
+        "explanation": "G7が一角．ローマ継承国．"
     },
     {
         "name": "サンマリノ共和国",
@@ -277,7 +277,7 @@
         "EU": "N",
         "currency": "ユーロ",
         "language": "イタリア語",
-        "explanation": ""
+        "explanation": "世界最古の共和国．"
     },
     {
         "name": "バチカン市国",
@@ -287,7 +287,7 @@
         "EU": "N",
         "currency": "ユーロ",
         "language": "イタリア語，ラテン語",
-        "explanation": ""
+        "explanation": "国連オブザーバー．聖座．"
     },
     {
         "name": "マルタ共和国",
@@ -297,7 +297,7 @@
         "EU": "Y",
         "currency": "ユーロ",
         "language": "マルタ語，英語",
-        "explanation": ""
+        "explanation": "マルタ階段の舞台．マルタ騎士団国とは異なる．"
     },
     {
         "name": "スロベニア共和国",
