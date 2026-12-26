@@ -1,28 +1,39 @@
-<!DOCTYPE html>
-<html lang="ja">
+<!Doctype html>
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>新規登録</title>
+  <meta charset="utf-8">
+  <title>新規作成</title>
+  <style>
+  .explanation{
+    width: 100%;
+    height: 24em;
+  }
+  table { border-collapse: collapse; width: 80%;}
+    th, td { border: 1px solid #6b7280; padding: 6px 12px; }
+    tbody tr:nth-child(even) { background: #f3f4f6; }
+  
+  </style>
 </head>
 <body>
-    <form action="/euros" method="POST">
-        <input type="text" name="name" required>
-        <label for="name">name:</label><br>
-        <input type="text" name="regione" required>
-        <label for="regione">regione:</label><br>
-        <input type="text" name="captal" required>
-        <label for="captal">captal:</label><br>
-        <input type="text" name="anthem" required>
-        <label for="anthem">anthem:</label><br>
-        <input type="text" name="EU" required>
-        <label for="EU">EU:</label><br>
-        <input type="text" name="currency" required>
-        <label for="currency">currency:</label><br>
-        <input type="text" name="language" required>
-        <label for="language">language:</label><br>
-        <input type="text" name="explanation" required>
-        <label for="explanation">explanation:</label><br>
-        <input type="submit" values="登録">
-    </form>
+  <h2>新たに欧州で独立宣言</h2>
+  <form action="/euros" method="POST">
+    <table>
+      <colgroup>
+        <col style="width: 20%;">
+        <col style="width: 80%;">
+      </colgroup>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>国名</td><td><input type="text" name="name" required></td></tr>
+      <tr><td>地域</td><td><input type="text" name="regione"></td></tr>
+      <tr><td>首都</td><td><input type="text" name="captal"></td></tr>
+      <tr><td>国歌</td><td><input type="text" name="anthem"></td></tr>
+      <tr><td>EU加盟の可否</td><td><input type="text" name="EU"></td></tr>
+      <tr><td>通貨</td><td><input type="text" name="currency"></td></tr>
+      <tr><td>公用語</td><td><input type="text" name="language"></td></tr>
+      <tr><td>特記事項</td><td><textarea class="explanation" type="text" size = "15" name="explanation" ></textarea></td></tr>
+    </table>
+    <input type="submit" values="登録">
+  </form>
+  <a href="/euros/">欧州国家一覧に戻る</a>
 </body>
 </html>
